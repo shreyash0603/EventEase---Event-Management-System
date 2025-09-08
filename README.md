@@ -1,1 +1,1 @@
-# EventEase---Event-Management-System
+# Event-Management-System
